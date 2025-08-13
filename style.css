@@ -1,0 +1,123 @@
+.text{
+    text-transform: capitalize;
+    display: flex;
+    justify-content: space-between;
+    
+}
+.type{
+    text-transform: capitalize;
+}
+.button{
+    margin-left: 500px;
+}
+.turn{
+    justify-content: space-between;
+    display: flex;
+    background-color: cadetblue;
+    
+}
+.gazzah{
+    background-color: aqua;
+      margin-left: 7px;
+}
+.medical{
+    background-color: aquamarine;
+      margin-left: 7px;
+}
+.education{
+    background-color: burlywood;
+      margin-left: 7px;
+}
+.family{
+    background-color: blueviolet;
+      margin-left: 7px;
+}
+.daily{
+    background-color: blanchedalmond;
+      margin-left: 7px;
+}
+.donate{
+    background-color: brown;
+    margin-left: 7px;
+     
+}
+.camp{
+    text-transform: capitalize;
+    background-color: aquamarine;
+    text-align: center;
+    padding-top: 6px;
+}
+.logos{
+    display: flex;
+    justify-content: space-between;
+    background-color: aquamarine;
+} 
+.treat{
+    background-color: antiquewhite;
+    display: flex; 
+    justify-content: space-around;
+}
+
+
+
+    
+
+.container{
+    background-color: blue;
+    display: flex;
+    justify-content: space-around;
+}
+.media{
+    background-color: blue;
+    text-align: center;
+    margin: 30px;
+    color: aliceblue;
+}
+.tim{
+    display: flex;
+    justify-content: space-evenly;
+    text-transform: capitalize;
+}
+.tom{
+    background-color: blueviolet;
+    text-align: center;
+}
+.subs{
+    text-align: center;
+    width: 400px;
+    height: 40px;
+    background-color: blue;
+}
+.e-mail{
+    text-align: center;
+    width: 400px;
+    height: 40px;
+    background-color: blue;
+
+}
+.add{
+    background-color: black;
+    display: flex;
+    color: aliceblue;
+    justify-content: space-evenly ;
+    margin: 10PX;
+}
+.trap{
+    width: 200PX;
+    height: 30PX;
+    text-align: center;
+}
+#save{
+    width: 200PX;
+    height: 30PX;
+    text-align: center;
+}
+.email{
+    background-color: blue;
+    text-align: center;
+    color: aliceblue;
+}
+
+
+    
+
